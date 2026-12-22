@@ -7,3 +7,4 @@ Pictures and music for my soichat profile themes, served with GitHub Pages.
 - rw/: Rose Wonderland theme (song, backgrounds, frames, gate film, effects)
 - alice2b/: Alice 2b theme (backgrounds, frames, gate film, buttons)
 - celestia/: Celestia Royale theme (backgrounds, frames, planet and orbit effects, gate film); song is rw/song-v5.mp3
+- lacetoy/: Lace Toy Room theme (backgrounds, panels, frames, moving room, swinging charms, effects)
