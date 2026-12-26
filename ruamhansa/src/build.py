@@ -4,7 +4,7 @@ import re, sys, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
 VER = sys.argv[1] if len(sys.argv) > 1 else "v1"
-SONG = "https://manopp55-cmd.github.io/soichat-assets/ruamhansa/song.mp3"
+SONG = "https://wg0gefkffzojthha.public.blob.vercel-storage.com/nextkob/b98d4709-917e-4323-af33-c83a40410ddf-cut-IdWH3S7Lg8bJufNggpSOSD3Cztp69F.mp3"
 A = "https://manopp55-cmd.github.io/soichat-assets/ruamhansa"
 P = ".profile-wrap:not(#rhA):not(#rhB):not(#rhC)"
 SC = "mat-sidenav-container:has(.profile-wrap)"
@@ -34,7 +34,7 @@ if css.count("{") != css.count("}"):
     errs.append("brace mismatch %d/%d" % (css.count("{"), css.count("}")))
 
 header = "[tab bg=#FFF6E6 textColor=#B8322A dark_bg=#FFF6E6 dark_textColor=#B8322A]\n[fontstyle='Mali', cursive]\n[fontcolor=#5A3A22]\n\n"
-out = header + "[css]\n" + css + "\n[/css]\n\n[audio url=%s height=35]\n" % SONG
+out = header + "[css]\n" + css + "\n[/css]\n\n[audio url=%s height=60]\n" % SONG
 try:
     out.encode("ascii")
 except UnicodeEncodeError:
