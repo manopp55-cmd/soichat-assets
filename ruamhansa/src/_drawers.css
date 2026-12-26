@@ -1,0 +1,7 @@
+@media(max-width:1023.98px){mat-sidenav-container:has(.profile-wrap) mat-sidenav.mat-drawer.sidenav.mat-drawer-side{visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+}
+@media(max-width:599.98px),(orientation:portrait) and (max-width:1023.98px){mat-sidenav-container:has(.profile-wrap) mat-sidenav.mat-drawer.right-sidenav.mat-drawer-side{visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+}
+@media(orientation:landscape) and (min-width:600px) and (max-height:600px){mat-sidenav-container:has(.profile-wrap) mat-sidenav.mat-drawer.right-sidenav.right-sidenav{opacity:1!important;visibility:visible!important}
+mat-sidenav-container:has(.profile-wrap) mat-sidenav.mat-drawer.right-sidenav.right-sidenav:not(.mat-drawer-opened):not(:has(.chat-list-content *)){visibility:hidden!important}
+}
