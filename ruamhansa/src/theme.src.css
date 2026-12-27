@@ -388,6 +388,35 @@ body:has(.profile-wrap) .soichat-navbar-container :is(a.bars,.menu-items a.link,
 @keyframes rhFlag{0%,100%{transform:scaleY(1) skewX(0deg)}50%{transform:scaleY(.86) skewX(-4deg)}}
 @keyframes rhNavBob{0%,100%{transform:translateY(0)}15%{transform:translateY(-3px) rotate(-8deg)}30%{transform:translateY(0)}}
 
+/* ---------- 11b. whole-theme effects: balloons, scroll pop-in, music notes, stickers ---------- */
+@P::after{content:'';position:fixed;z-index:3;left:2%;bottom:-170px;width:96px;height:146px;pointer-events:none;background:radial-gradient(farthest-side,#fffd 96%,#0000) 12px 19px/8px 10px no-repeat,radial-gradient(farthest-side at 50% 45%,#FF7A6E 55%,#C9372C 94%,#0000) 4px 12px/32px 40px no-repeat,conic-gradient(from 150deg at 50% 0,#C9372C 0 60deg,#0000 0) 16px 50px/8px 6px no-repeat,radial-gradient(farthest-side,#fffd 96%,#0000) 42px 7px/8px 10px no-repeat,radial-gradient(farthest-side at 50% 45%,#FFD94F 55%,#D59B12 94%,#0000) 34px 0px/32px 40px no-repeat,conic-gradient(from 150deg at 50% 0,#D59B12 0 60deg,#0000 0) 46px 38px/8px 6px no-repeat,radial-gradient(farthest-side,#fffd 96%,#0000) 70px 21px/8px 10px no-repeat,radial-gradient(farthest-side at 50% 45%,#7CC2F5 55%,#2E7DC2 94%,#0000) 62px 14px/32px 40px no-repeat,conic-gradient(from 150deg at 50% 0,#2E7DC2 0 60deg,#0000 0) 74px 52px/8px 6px no-repeat,linear-gradient(to top right,#0000 calc(50% - .7px),#A07A55 calc(50% - .7px) calc(50% + .7px),#0000 calc(50% + .7px)) 20px 50px/26px 92px no-repeat,linear-gradient(to top left,#0000 calc(50% - .7px),#A07A55 calc(50% - .7px) calc(50% + .7px),#0000 calc(50% + .7px)) 46px 38px/5px 104px no-repeat,linear-gradient(to top left,#0000 calc(50% - .7px),#A07A55 calc(50% - .7px) calc(50% + .7px),#0000 calc(50% + .7px)) 46px 52px/32px 90px no-repeat;filter:drop-shadow(0 6px 6px rgba(90,40,10,.18));opacity:0}
+@P soi-user-image-snippet::after{content:'';position:fixed;z-index:3;right:3%;bottom:-130px;width:44px;height:112px;pointer-events:none;background:radial-gradient(farthest-side,#fffd 96%,#0000) 12px 8px/8px 11px no-repeat,radial-gradient(farthest-side at 50% 45%,#FFA6C9 55%,#D9578C 94%,#0000) 4px 0px/34px 43px no-repeat,conic-gradient(from 150deg at 50% 0,#D9578C 0 60deg,#0000 0) 17px 41px/8px 6px no-repeat,linear-gradient(#A07A55,#A07A55) 20px 46px/1.4px 64px no-repeat;filter:drop-shadow(0 6px 6px rgba(90,40,10,.18));opacity:0}
+@P .profile-comments .comment-section li:nth-child(3n+1):not(li li)::after{content:'\2665';position:absolute;right:8px;top:6px;font:700 18px/1 sans-serif;color:#F2668B;text-shadow:0 1px 0 #fff,0 2px 3px rgba(150,40,70,.3);pointer-events:none}
+@P .profile-comments .comment-section li:nth-child(3n+2):not(li li)::after{content:'\2605';position:absolute;right:8px;top:5px;font:700 18px/1 sans-serif;color:#F2B51E;text-shadow:0 1px 0 #fff,0 2px 3px rgba(150,100,0,.3);pointer-events:none}
+@P .profile-text.profile-text:has(.profile_mp3_player:playing) soi-profile-text::after{content:'\266A';position:absolute;left:34px;bottom:110px;z-index:3;font:700 22px/1 sans-serif;color:#E2483D;text-shadow:20px -6px 0 #3E9BE0,40px 4px 0 #F2B51E;pointer-events:none}
+@P .profile-comments .comment-section li{transition:translate .3s cubic-bezier(.3,1.5,.5,1)}
+@media(hover:hover){@P .profile-comments .comment-section li:not(li li):hover{translate:0 -4px}@P .profile-comments .comment-section li:hover::before{rotate:3deg}}
+@P .profile-container .user-image{transition:scale .3s cubic-bezier(.3,1.6,.5,1)}
+@P .profile-container .user-image:active{scale:.96}
+@P ::selection{background:#FFD45A;color:#5A3A22}
+html:has(.profile-wrap){scrollbar-color:#E2483D #FFF1D6}
+html:has(.profile-wrap)::-webkit-scrollbar{width:10px}
+html:has(.profile-wrap)::-webkit-scrollbar-track{background:repeating-linear-gradient(180deg,#FFF1D6 0 14px,#FFE3A8 14px 28px)}
+html:has(.profile-wrap)::-webkit-scrollbar-thumb{border-radius:8px;border:2px solid #FFF1D6;background:linear-gradient(180deg,#FF7A6E,#E2483D 50%,#B8322A)}
+@media(prefers-reduced-motion:no-preference){
+@P::after{animation:rhBalloon 24s ease-in-out 10s infinite}
+@P soi-user-image-snippet::after{animation:rhBalloon 30s ease-in-out 19s infinite reverse}
+@P :is(.imglist-container.imglist-container,.profile-comments.profile-comments)::before{animation:rhTitleBob 2.6s ease-in-out infinite}
+@P .profile-comments .comment-section li:not(li li)::after{display:inline-block;animation:rhBeat 1.8s ease-in-out infinite}
+@P .profile-text.profile-text:has(.profile_mp3_player:playing) soi-profile-text::after{animation:rhNotes 2.6s ease-out infinite}
+@supports(animation-timeline:view()){
+@P :is(.profile-text,.imglist-container,.vote-info-container,.profile-comments){animation:rhRise linear both;animation-timeline:view();animation-range:entry 0% entry 75%}
+@P .profile-comments .comment-section li:not(li li){animation:rhRise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+}
+}
+@keyframes rhBalloon{0%{opacity:0;translate:0 0;rotate:-5deg}4%{opacity:1}25%{rotate:5deg;translate:14px -30vh}50%{rotate:-4deg;translate:-8px -62vh}75%{rotate:4deg;translate:12px -94vh}92%{opacity:1}100%{opacity:0;rotate:-3deg;translate:0 calc(-100vh - 220px)}}
+@keyframes rhNotes{0%{opacity:0;translate:0 10px;scale:.7}20%{opacity:1}100%{opacity:0;translate:10px -46px;scale:1.15;rotate:12deg}}
+@keyframes rhRise{from{opacity:0;translate:0 46px;scale:.94}to{opacity:1;translate:0 0;scale:1}}
 /* ---------- 12. focus, small screens, reduced motion ---------- */
 @P :is(a,button,input,textarea,.tile):focus-visible{outline:3px solid #E2483D!important;outline-offset:3px!important}
 @media(max-width:767px){
