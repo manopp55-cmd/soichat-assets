@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 64"><defs>
+<radialGradient id="h"><stop offset="0" stop-color="#ffd27a" stop-opacity=".75"/><stop offset=".45" stop-color="#ffaa3c" stop-opacity=".28"/><stop offset="1" stop-color="#ff8c1e" stop-opacity="0"/></radialGradient>
+<linearGradient id="o" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff7a12"/><stop offset=".55" stop-color="#ffb12e"/><stop offset="1" stop-color="#ff8a1c" stop-opacity=".85"/></linearGradient>
+<linearGradient id="y" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff7d6"/><stop offset=".7" stop-color="#ffe27a"/><stop offset="1" stop-color="#ffc53d"/></linearGradient></defs>
+<style>.f,.y,.w,.h{transform-origin:20px 56px}.f{animation:a 1.7s ease-in-out infinite}.y{animation:b 0.63s ease-in-out infinite alternate}.w{animation:a 2.3s ease-in-out infinite reverse}.h{transform-origin:20px 40px;animation:g 1.7s ease-in-out infinite}
+@keyframes a{0%,100%{transform:skewX(0) scale(1,1)}17%{transform:skewX(5deg) scale(.95,1.09)}34%{transform:skewX(-3deg) scale(1.04,.93)}52%{transform:skewX(-7deg) scale(.93,1.12)}71%{transform:skewX(2deg) scale(1.06,.9)}86%{transform:skewX(4deg) scale(.97,1.04)}}
+@keyframes b{0%{transform:scale(1,.9) skewX(-2deg)}40%{transform:scale(.92,1.08) skewX(3deg)}100%{transform:scale(1.05,.97) skewX(-4deg)}}
+@keyframes g{0%,100%{opacity:.75;transform:scale(1)}30%{opacity:1;transform:scale(1.1)}55%{opacity:.6;transform:scale(.93)}78%{opacity:.95;transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<circle class="h" cx="20" cy="40" r="20" fill="url(#h)"/>
+<path class="f" d="M20 14C23 25 29.5 34 29.5 43.5C29.5 51 25.5 56 20 56S10.5 51 10.5 43.5C10.5 34 17 25 20 14Z" fill="url(#o)"/>
+<path class="y" d="M20 27C22 35 26 40 26 46.5C26 51.5 23.3 55 20 55S14 51.5 14 46.5C14 40 18 35 20 27Z" fill="url(#y)"/>
+<g class="w"><ellipse cx="20" cy="49" rx="3.2" ry="5.4" fill="#fffef6"/><ellipse cx="20" cy="54" rx="2.6" ry="2" fill="#7fb4ff" opacity=".75"/></g>
+<path d="M20 57.5V51.5" stroke="#3a1c0c" stroke-width="1.5" stroke-linecap="round"/></svg>
