@@ -380,6 +380,13 @@ body:has(.profile-wrap) .soichat-navbar-container .menu-items a.uollink .count{p
 /* PC: toy cursor and soft vignette */
 @media(hover:hover) and (pointer:fine){html:has(.profile-wrap),html:has(.profile-wrap) body *{cursor:url("@A/cur-hand.png") 2 1,auto}html:has(.profile-wrap) :is(a,button,a *,button *,label,.tile,.tile *){cursor:url("@A/cur-star.png") 15 15,pointer!important}html:has(.profile-wrap) :is(input,textarea,.pell-content,.pell-content *){cursor:text!important}}
 @media(min-width:1000px){@SC::before{background:radial-gradient(ellipse 60% 120% at 50% 50%,transparent 58%,rgba(70,30,8,.45)),url("@A/bg.webp") center/cover no-repeat,#F4D9B0}}
+/* mascot: little wind-up bear that follows the scroll */
+@G .main-content::after{content:'';position:fixed;z-index:450;right:max(6px,env(safe-area-inset-right));bottom:calc(8px + env(safe-area-inset-bottom));width:64px;height:84px;pointer-events:none;background:url("@A/mascot.svg") 50% 100%/contain no-repeat;transform-origin:50% 100%;animation:rhMIn 9s cubic-bezier(.3,1.5,.5,1) both,rhMSway 3.6s ease-in-out 9s infinite}
+@media(min-width:1000px){@G .main-content::after{right:calc(50% - 470px);width:110px;height:144px}}
+@keyframes rhMIn{0%,86%{opacity:0;translate:0 60px;scale:.4}100%{opacity:1;translate:0 0;scale:1}}
+@keyframes rhMSway{0%,100%{rotate:-3deg}50%{rotate:3deg}}
+@supports (animation-timeline:scroll()){@G .main-content::after{animation:rhMIn 9s cubic-bezier(.3,1.5,.5,1) both,rhMSway 3.6s ease-in-out 9s infinite,rhMHop auto linear 40 both;animation-timeline:auto,auto,scroll(root)}@media(min-width:840px){@SC mat-sidenav-content{scroll-timeline:--rhs block}@G .main-content::after{animation-timeline:auto,auto,--rhs}}}
+@keyframes rhMHop{0%,100%{transform:translateY(0) scale(1,1)}20%{transform:translateY(0) scale(1.08,.9)}50%{transform:translateY(-18px) scale(.95,1.06)}80%{transform:translateY(0) scale(1.06,.93)}}
 /* side menus: hidden, shown when the mouse is over them (desktop only) */
 @media (hover:hover) and (pointer:fine) and (min-width:1024px){
 @SC mat-sidenav.mat-drawer-opened:not(#rh){display:block!important;filter:opacity(0);transition:filter .35s ease .25s!important;background:linear-gradient(180deg,#FFF8EEee,#FBE6C8ee)!important;backdrop-filter:blur(12px) saturate(1.1);-webkit-backdrop-filter:blur(12px) saturate(1.1);box-shadow:0 0 0 3px #E9B86E,0 10px 30px rgba(90,40,10,.3)!important}
@@ -535,4 +542,4 @@ html:has(.profile-wrap)::-webkit-scrollbar-thumb{border-radius:8px;border:2px so
 @P .profile-text .profile_mp3_player.profile_mp3_player{left:16px!important;width:calc(100% - 32px)!important}
 @P .profile-text.profile-text:has(.profile_mp3_player)::after{padding-left:14px;background:repeating-linear-gradient(178deg,rgba(255,255,255,.07) 0 3px,rgba(0,0,0,.05) 3px 7px),linear-gradient(180deg,#D8995A,#B9773F 55%,#9C5F2C)}
 }
-@media(prefers-reduced-motion:reduce){@P *,@P *::before,@P *::after,@P::before{animation:none!important;transition:none!important}@SC::after{animation:none!important}}
+@media(prefers-reduced-motion:reduce){@P *,@P *::before,@P *::after,@P::before{animation:none!important;transition:none!important}@SC::after{animation:none!important}@G .main-content::after{animation:none!important}}
