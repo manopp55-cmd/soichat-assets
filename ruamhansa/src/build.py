@@ -8,7 +8,7 @@ SONG = "https://wg0gefkffzojthha.public.blob.vercel-storage.com/nextkob/b98d4709
 A = "https://manopp55-cmd.github.io/soichat-assets/ruamhansa"
 P = ".profile-wrap:not(#rhA):not(#rhB):not(#rhC)"
 SC = "mat-sidenav-container:has(.profile-wrap)"
-G = "app-root:has(.profile-wrap):not(:has(soi-edit-profile-text)):not(:has(mat-dialog-container))"
+G = "app-root:has(.profile-wrap):not(:has(soi-edit-profile-text))"
 
 src = (HERE / "theme.src.css").read_text(encoding="utf-8")
 src = re.sub(r"/\*.*?\*/", "", src, flags=re.S)
