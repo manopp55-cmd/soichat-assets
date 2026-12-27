@@ -336,6 +336,7 @@ body:has(.profile-wrap) .soichat-navbar-container .menu-items a.uollink .count{p
 @P .profile-name{overflow:visible!important;margin-top:34px!important}
 @P .profile-name::before{content:'';position:absolute;left:20px;right:20px;top:-30px;height:32px;pointer-events:none;background:radial-gradient(circle at 50% 5px,#FFE7A8 0 2px,#C9A15C 2.5px 4px,#6B4A22 4.5px 5.5px,transparent 6px),linear-gradient(to top right,transparent calc(50% - 1.5px),#B98A4E calc(50% - 1.5px) calc(50% + 1.5px),transparent calc(50% + 1.5px)) 0 4px/50% 28px no-repeat,linear-gradient(to top left,transparent calc(50% - 1.5px),#B98A4E calc(50% - 1.5px) calc(50% + 1.5px),transparent calc(50% + 1.5px)) 100% 4px/50% 28px no-repeat}
 @P .profile-name .name .text{font-size:24px!important}
+@media(max-width:599.98px){@P .profile-name{margin-left:calc(21.5% + 6px)!important;margin-right:12px!important;width:auto!important;max-width:none!important}}
 @P .profile-name .user-status-online{filter:drop-shadow(0 0 3px #7CFF8A);animation:rhBlink 1.6s ease-in-out infinite}
 @keyframes rhBlink{50%{opacity:.45;scale:.85}}
 /* action buttons: toy icons that match each button */
