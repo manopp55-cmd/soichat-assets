@@ -11,3 +11,4 @@ Pictures and music for my soichat profile themes, served with GitHub Pages.
 - santa/: Santa Golden Night theme (song, background, wreath frame, sleigh, frost gate, footer tree)
 - ruamhansa/: Ruam Hansa Naruk toy gang theme (song, room background, toy chest gate, ABC frame, gang, rocket robot)
 - valentine/: Sweet Love Cafe Valentine theme (original music-box song, cafe background, strawberry cake frame, cake picture)
+- moomai/: Moo & Mai theme (wheat field backgrounds, cow frame, calf and wheat mascots, clay icons, red curtain entrance)
