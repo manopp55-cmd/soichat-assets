@@ -1,0 +1,182 @@
+[audio url=https://wg0gefkffzojthha.public.blob.vercel-storage.com/nextkob/40eaffcc-c820-47fe-8f06-9932ec68eab4-cut-SJEgjt0XEPGvkTTXQno6BkOKO4nIR2.mp3 height=60]
+
+[css]
+@font-face{font-family:CgMitr;font-weight:400;font-display:swap;src:url("https://fonts.gstatic.com/s/mitr/v13/pxiLypw5ucZF-Sg4Maj_.woff2") format("woff2");unicode-range:U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:CgMitr;font-weight:400;font-display:swap;src:url("https://fonts.gstatic.com/s/mitr/v13/pxiLypw5ucZF-Tw4MQ.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:CgHead;font-weight:400;font-display:swap;src:url("https://fonts.gstatic.com/s/chonburi/v14/8AtqGs-wOpGRTBq66LWJHLzriA.woff2") format("woff2");unicode-range:U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:CgHead;font-weight:400;font-display:swap;src:url("https://fonts.gstatic.com/s/chonburi/v14/8AtqGs-wOpGRTBq66LWdHLw.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+html:has(.profile-wrap),body:has(.profile-wrap),body:has(.profile-wrap) :has(> mat-sidenav-container){background:#16061f!important}
+mat-sidenav-container:has(.profile-wrap){background:#16061f!important}
+mat-sidenav-container .mat-drawer-content:has(.profile-wrap){background:#16061f!important;scrollbar-color:#d9a945 #16061f}
+
+body:has(.profile-wrap) .soichat-navbar-container{background:linear-gradient(180deg,#3a1758,#1d0a2e)!important;border:0!important;border-bottom:2px solid #d9a945!important;box-shadow:0 2px 14px #b57bff66!important}
+body:has(.profile-wrap) .soichat-navbar-container mat-toolbar{background:transparent!important}
+body:has(.profile-wrap) .soichat-navbar-container :is(a,button,.mat-icon,span){color:#ffe9b8!important}
+body:has(.profile-wrap) .soichat-navbar-container img[alt=soichat]{filter:brightness(0) invert(88%) sepia(30%) saturate(700%) hue-rotate(345deg)}
+body:has(.profile-wrap) .soichat-navbar-container :has(> img[alt=soichat]),body:has(.profile-wrap) .soichat-navbar-container img[alt=soichat] ~ *{color:#ffe9b8!important;-webkit-text-fill-color:#ffe9b8}
+body:has(.profile-wrap) .soichat-navbar-container a.link.link > :is(mat-icon:not(.visible-flex-desktop),soi-users-online-icon){box-sizing:border-box;width:42px!important;height:42px!important;min-width:42px;padding:9px;display:grid!important;place-items:center;position:relative;border-radius:50%;background:radial-gradient(circle at 35% 25%,#b98bff,#6a2fa3 45%,#2c0f47);border:2px solid #e9bd5e;box-shadow:0 0 0 1px #1d0a2e,0 0 9px #b57bff88;transition:scale .15s;animation:cgBob 2.6s ease-in-out infinite alternate}
+body:has(.profile-wrap) .soichat-navbar-container a.link.link > :is(mat-icon:not(.visible-flex-desktop),soi-users-online-icon) :is(svg,div,span){color:#fff3d2!important}
+body:has(.profile-wrap) .soichat-navbar-container a.link.link > :is(mat-icon:not(.visible-flex-desktop),soi-users-online-icon) svg{width:100%;height:100%}
+body:has(.profile-wrap) .soichat-navbar-container a.link.link > :is(mat-icon:not(.visible-flex-desktop),soi-users-online-icon) .uol-inner{position:absolute!important;inset:0!important;width:auto!important;height:auto!important;margin:0!important;display:grid!important;place-items:center;font-weight:700;font-size:11px;border-color:#0000!important}
+body:has(.profile-wrap) .soichat-navbar-container a.link.link > :is(mat-icon:not(.visible-flex-desktop),soi-users-online-icon) .uol-inner .count{margin:0!important;display:flex;justify-content:center}
+body:has(.profile-wrap) .soichat-navbar-container a.link.link > :is(mat-icon:not(.visible-flex-desktop),soi-users-online-icon) .uol-inner .count span{margin:0!important}
+body:has(.profile-wrap) .soichat-navbar-container a.link:nth-child(even) > :is(mat-icon,soi-users-online-icon){animation-delay:-1.3s}
+body:has(.profile-wrap) .soichat-navbar-container a.link:active > :is(mat-icon,soi-users-online-icon){scale:.9}
+body:has(.profile-wrap) .soichat-navbar-container a.link:focus-visible{outline:3px solid #ffe9b8}
+body:has(.profile-wrap) .soichat-navbar-container a.navbar-login-link .navbar-login-label{color:#fff3d2!important;background:#6a2fa3;border:1.5px solid #e9bd5e;border-radius:999px;padding:6px 7px;line-height:1.2;white-space:nowrap;font-size:12px}
+body:has(.profile-wrap) .soichat-navbar-container a.link span.visible-flex-desktop{font-weight:700;margin-left:6px}
+
+mat-sidenav-container:has(.profile-wrap) mat-sidenav{background:#1d0a2e!important}
+mat-sidenav-container:has(.profile-wrap) mat-sidenav .main-nav-list,mat-sidenav-container:has(.profile-wrap) mat-sidenav.mat-drawer-end .mat-drawer-inner-container > *{background:#26103b!important;color:#f8ecff}
+body:has(.profile-wrap) mat-sidenav.mat-drawer-end :is(a,p,span,h3,h4,button,mat-icon,.mat-icon){color:#f8ecff!important}
+body:has(.profile-wrap) mat-sidenav:not(.mat-drawer-end) .main-nav-list a.mat-mdc-list-item{height:46px!important;margin:5px 8px;width:auto;padding:0 8px!important;border:1.5px solid #d9a945;border-radius:999px;background:linear-gradient(135deg,#5a2a87,#32124f)!important;transition:translate .2s}
+body:has(.profile-wrap) mat-sidenav:not(.mat-drawer-end) .main-nav-list a.mat-mdc-list-item:is(:hover,:focus-visible,.nav-list-active){translate:4px 0;border-color:#fff3d2;box-shadow:0 0 10px #b57bff}
+body:has(.profile-wrap) mat-sidenav:not(.mat-drawer-end) .main-nav-list :is(.mdc-list-item__primary-text,.mdc-list-item__primary-text *){color:#fff3d2!important;font-weight:700!important;font-size:15px!important;letter-spacing:0!important}
+body:has(.profile-wrap) mat-sidenav:not(.mat-drawer-end) .main-nav-list a.mat-mdc-list-item > mat-icon{box-sizing:border-box;width:32px!important;height:32px!important;padding:6px;margin:0 10px 0 0!important;border-radius:50%;background:#f3e3ff;box-shadow:0 0 0 1.5px #e9bd5e;color:#6a2fa3}
+body:has(.profile-wrap) mat-sidenav:not(.mat-drawer-end) .main-nav-list mat-divider{border-top:2px dotted #d9a945!important;margin:8px 20px}
+@media (hover:hover) and (pointer:fine) and (min-width:1030px){
+body:has(.profile-wrap) mat-sidenav.mat-drawer-opened:not(#cg){display:block!important;filter:opacity(0);transition:filter .35s ease .25s!important}
+body:has(.profile-wrap) mat-sidenav.mat-drawer-opened:not(#cg):hover,body:has(.profile-wrap) mat-sidenav.mat-drawer-opened:not(#cg):has(:focus-visible){filter:none;transition-delay:0s!important}}
+
+.profile-wrap:not(#x):not(#y):not(#z){position:relative;display:flex;flex-direction:column;align-items:stretch;gap:0;overflow:clip;container-type:inline-size;width:min(100%,520px);max-width:520px;box-sizing:border-box;margin:0 auto;padding:0 0 24px;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/stage.webp") center top/100% auto no-repeat,radial-gradient(90% 420px at 50% 62%,#3b166088,#0000),#16061f;color:#f8ecff;border:0;border-radius:0}
+.profile-wrap:not(#x):not(#y):not(#z),.profile-wrap:not(#x):not(#y):not(#z) :is(a,span,div,p,button,input,textarea,li):not(mat-icon,.mat-icon){font-family:CgMitr,sans-serif!important}
+.profile-wrap:not(#x):not(#y):not(#z) > *{position:relative;margin:0;padding:0;width:100%;max-width:none;box-sizing:border-box}
+.profile-wrap:not(#x):not(#y):not(#z) :is(.lazy-load-content,div:has(> .profile-container)){margin:0;padding:0;width:100%}
+
+.profile-wrap:not(#x):not(#y):not(#z) .profile-container{position:relative;width:100%;height:105cqw;margin:0;padding:0;background:none}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-container::before{content:"";display:block;position:absolute;inset:0;z-index:0;pointer-events:none;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/tw-hero.svg") center top/100% auto no-repeat}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-container::after{content:"";position:absolute;left:14cqw;top:23cqw;width:72cqw;height:72cqw;z-index:2;pointer-events:none;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/frame.webp") center/100% 100% no-repeat;animation:cgFrame 4.5s ease-in-out infinite}
+@keyframes cgFrame{0%,100%{filter:drop-shadow(0 0 4px #b57bff66)}50%{filter:drop-shadow(0 0 14px #d9b0ff) brightness(1.08)}}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-container .user-image{position:absolute;left:29.6cqw;top:37.8cqw;width:40.4cqw;height:40.4cqw;margin:0;padding:0;z-index:1;overflow:hidden;border-radius:50%;box-shadow:none;border:0;background:linear-gradient(160deg,#e9d3ff,#7b3fb5)}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-container .user-image :is(soi-profile-image,.profile-image-clip,.image-wrapper,.wrap,a,soi-video-viewer,.height-block){display:block;width:100%!important;height:100%!important;border-radius:0;overflow:hidden;margin:0}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-container .user-image :is(img,video){display:block;width:100%!important;height:100%!important;object-fit:cover}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-container .online-status{position:absolute;left:8px;top:8px;margin:0;z-index:4;padding:2px 10px;font-size:clamp(11px,2.8cqw,14px);background:#2c0f47dd;border:1.5px solid #e9bd5e;border-radius:999px;color:#fff3d2}
+
+.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav{position:absolute!important;left:0;top:0;width:100%!important;height:105cqw;margin:0!important;padding:0!important;z-index:7;pointer-events:none;background:none!important;border:0!important;box-shadow:none!important;transform:none!important;filter:none!important}
+.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav :is(.top-nav-bar,mat-toolbar,.mat-toolbar){position:static!important;background:none!important;border:0!important;box-shadow:none!important;transform:none!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;height:auto!important}
+.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav :is(.push-down,.last-seen),.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav::before,.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav::after,.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav .top-nav-bar::before,.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav .top-nav-bar::after{display:none!important}
+.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav .profile-name{position:absolute!important;left:50%;translate:-50% -50%;top:81.2cqw;width:max-content!important;max-width:38cqw;height:8.4cqw;margin:0!important;padding:0!important;display:flex!important;align-items:center;justify-content:center;pointer-events:auto;background:none;border:0;box-shadow:none}
+.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav .profile-name .name{display:flex;align-items:center;justify-content:center;gap:2px;max-width:100%;min-width:0;margin:0}
+.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav .profile-name .text{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:CgHead,CgMitr,serif!important;font-weight:400;font-size:5.6cqw!important;line-height:1.5;color:#ffe9b8!important;-webkit-text-fill-color:#ffe9b8;text-shadow:0 1px 1px #1d0a2e,0 0 9px #e9bd5e!important}
+.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav .profile-name .mat-icon{flex:none;width:3.4cqw;height:3.4cqw;font-size:3.4cqw;color:#f0c867!important}
+.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav .top-right-buttons{position:absolute!important;right:6px;top:6px;left:auto;translate:none!important;transform:none!important;display:flex;gap:6px;pointer-events:auto}
+.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav .top-right-buttons button{width:44px!important;height:44px!important;min-width:44px!important;padding:0!important;display:grid!important;place-items:center;background:#2c0f47dd;border:1.5px solid #e9bd5e;border-radius:999px;color:#fff3d2!important}
+.profile-wrap:not(#x):not(#y):not(#z) > soi-top-nav .top-right-buttons :is(mat-icon,.mat-icon){color:#fff3d2!important}
+
+.profile-wrap:not(#x):not(#y):not(#z) > .infos{position:absolute!important;left:0;top:96.5cqw;width:100%;display:flex;justify-content:center;gap:2cqw;margin:0;z-index:6;pointer-events:none}
+.profile-wrap:not(#x):not(#y):not(#z) > .infos .info{display:flex;flex:0 0 auto;width:auto;gap:4px;align-items:center;padding:0 3cqw;margin:0;font-size:clamp(11px,3.1cqw,16px);line-height:1.8;white-space:nowrap;background:linear-gradient(110deg,#0000 36%,#fff8 50%,#0000 64%) 130% 0/250% 100% no-repeat,linear-gradient(180deg,#7b3fb5,#4b1c78)!important;border:1.5px solid #f0c867!important;border-radius:999px;color:#fff8e6!important;text-shadow:0 1px 2px #1d0a2e;pointer-events:auto;animation:cgGlint 4.2s ease-in-out infinite}
+.profile-wrap:not(#x):not(#y):not(#z) > .infos .info > div{width:auto!important;min-width:0!important;margin:0!important;padding:0!important}
+.profile-wrap:not(#x):not(#y):not(#z) > .infos :is(.label,.value,.txt,a,span){color:#fff8e6!important}
+.profile-wrap:not(#x):not(#y):not(#z) > .infos .info:has(.status-value),.profile-wrap:not(#x):not(#y):not(#z) > soi-marriages{display:none!important}
+
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:2.5cqw 1cqw;width:100%;height:auto;margin:3cqw 0 0;padding:0 2cqw;box-sizing:border-box;background:none;overflow:visible}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions > div,.profile-wrap:not(#x):not(#y):not(#z) .profile-actions > div > div,.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .transfer-button{display:contents}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button{position:relative;flex:0 0 22.5cqw;width:22.5cqw;min-width:44px!important;max-width:none;height:24.5cqw!important;min-height:44px;margin:0!important;padding:0!important;background:none!important;border:0!important;border-radius:3cqw!important;box-shadow:none!important;overflow:visible!important;line-height:1}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button :is(.mdc-button__label,.row-center){position:static;display:block;width:100%;height:100%}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button .mat-mdc-button-touch-target{position:absolute;inset:0;width:100%;height:100%;transform:none}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button::before{content:"";position:absolute;left:50%;top:0;translate:-50% 0;width:18.5cqw;height:18.5cqw;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/b-star.webp") center/100% no-repeat;transition:scale .15s;animation:cgBob 3.2s ease-in-out infinite alternate;filter:drop-shadow(0 0 5px #b57bff99)}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button::after{content:"";position:absolute;left:50%;top:0;translate:-50% 0;width:18.5cqw;height:18.5cqw;border-radius:50%;pointer-events:none;background:linear-gradient(115deg,#0000 38%,#fff9 50%,#0000 62%) 130% 0/250% 100% no-repeat;animation:cgGlint 4.5s ease-in-out infinite,cgBob 3.2s ease-in-out infinite alternate}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button:active::before{scale:.93}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button :is(.icon,mat-icon){opacity:0;position:absolute;left:50%;top:5cqw;translate:-50% 0;margin:0!important;width:8cqw!important;height:8cqw!important}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button .txt{position:absolute;left:50%;bottom:0;translate:-50% 0;max-width:22.3cqw;min-width:15cqw;box-sizing:border-box;padding:0 1.2cqw;height:5.8cqw;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;font-size:clamp(10px,3.3cqw,17px);background:linear-gradient(110deg,#0000 36%,#fff8 50%,#0000 64%) 130% 0/250% 100% no-repeat,linear-gradient(180deg,#7b3fb5,#4b1c78)!important;border:1.5px solid #f0c867!important;border-radius:999px;color:#fff8e6!important;text-shadow:0 1px 2px #1d0a2e;animation:cgGlint 3.6s ease-in-out infinite}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button .txt *{color:inherit!important}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button:focus-visible{outline:3px solid #ffe9b8!important}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button:has(mat-icon[data-mat-icon-name="comment"])::before{background-image:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/b-chat.webp")}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button:has(mat-icon[data-mat-icon-name="gift"])::before{background-image:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/b-gift.webp")}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions .soi-icon-txt-button:has(mat-icon[data-mat-icon-name="coins"])::before{background-image:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/b-coin.webp")}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions :is(.mat-mdc-menu-trigger,.favorite-filter-button,[soi-fav-button] .soi-icon-txt-button).soi-icon-txt-button::before{background-image:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/b-heart.webp")}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-actions #wheelbutton .soi-icon-txt-button::before,.profile-wrap:not(#x):not(#y):not(#z) .profile-actions #wheelbutton.soi-icon-txt-button::before{background-image:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/b-wheel.webp")}
+
+.profile-wrap:not(#x):not(#y):not(#z) soi-profile-text{display:block;position:relative;width:92cqw;min-height:36cqw;margin:6cqw 4cqw 0;padding:33cqw 3cqw 4cqw;box-sizing:border-box;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/tw-panel.svg") center top/100% auto no-repeat,linear-gradient(180deg,#3a1758f2,#1d0a2ef7);border:1.5px solid #d9a945;border-radius:5cqw;box-shadow:inset 0 0 0 4px #1d0a2e,inset 0 0 0 5px #d9a94566,inset 0 0 28px #b57bff33,0 6px 18px #0007;text-align:center;font-size:clamp(13px,3.6cqw,18px);line-height:1.75;color:#f8ecff}
+.profile-wrap:not(#x):not(#y):not(#z) > .soi-profile-about{position:relative;margin:0;padding:0;width:100%;background:none;border:0;box-shadow:none}
+.profile-wrap:not(#x):not(#y):not(#z) soi-profile-text p{margin-left:3cqw;margin-right:3cqw;overflow-wrap:anywhere}
+.profile-wrap:not(#x):not(#y):not(#z) soi-profile-text::after{content:"";position:absolute;left:4cqw;top:-3cqw;width:20cqw;height:35.2cqw;pointer-events:none;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/mic.webp") center/contain no-repeat;transform-origin:50% 96%;animation:cgMic 4s ease-in-out infinite alternate;filter:drop-shadow(0 4px 8px #0008)}
+.profile-wrap:not(#x):not(#y):not(#z):has(.profile_mp3_player:playing) soi-profile-text::after{animation-duration:.8s}
+@keyframes cgMic{from{rotate:-3deg}to{rotate:3deg}}
+.profile-wrap:not(#x):not(#y):not(#z):has(.profile_mp3_player:playing) soi-profile-text{background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/notes.svg") center top/100% auto no-repeat,url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/tw-panel.svg") center top/100% auto no-repeat,linear-gradient(180deg,#4a1d70f2,#1d0a2ef7)}
+.profile-wrap:not(#x):not(#y):not(#z) > .soi-profile-about::before{content:"เพลงแห่งค่ำคืนนี้";position:absolute;z-index:3;left:30cqw;right:8cqw;top:9.5cqw;text-align:center;white-space:nowrap;font-family:CgHead,CgMitr,serif!important;font-weight:400;color:#ffe3a0;text-shadow:0 1px 0 #6a3d08,0 0 12px #b57bff;font-size:5.4cqw;line-height:1.8;pointer-events:none}
+.profile-wrap:not(#x):not(#y):not(#z) soi-profile-text .profile_mp3_player{display:block;position:absolute;left:28cqw;top:17cqw;width:59cqw;height:max(40px,10.5cqw);margin:0;border:2px solid #e9bd5e;box-sizing:border-box;background:#f3e3ff;border-radius:999px;z-index:499;color-scheme:light;accent-color:#7b3fb5;transform-origin:20px 50%;transform:scale(calc(260 - 259*var(--cgOff,0)));opacity:calc(.004 + .996*var(--cgOff,0));transition:--cgOff 0s 99999s allow-discrete;animation:cgUnder 3s linear;clip-path:inset(0 round 999px)}
+.profile-wrap:not(#x):not(#y):not(#z) soi-profile-text audio::-webkit-media-controls-enclosure{height:100%;max-height:100%;border-radius:999px;background:#f3e3ff}
+.profile-wrap:not(#x):not(#y):not(#z) soi-profile-text audio::-webkit-media-controls-panel{height:100%;background:#f3e3ff;justify-content:center}
+@keyframes cgUnder{from,to{opacity:.004}}
+.profile-wrap:not(#x):not(#y):not(#z) soi-profile-text::before{content:"▶  แตะเพื่อฟังเพลง";position:absolute;left:28cqw;top:17cqw;width:59cqw;height:max(40px,10.5cqw);display:flex;align-items:center;justify-content:center;white-space:nowrap;pointer-events:none;font-size:clamp(12px,4cqw,19px);background:linear-gradient(110deg,#0000 36%,#fff8 50%,#0000 64%) 130% 0/250% 100% no-repeat,linear-gradient(180deg,#7b3fb5,#4b1c78)!important;border:1.5px solid #f0c867!important;border-radius:999px;color:#fff8e6!important;text-shadow:0 1px 2px #1d0a2e;box-sizing:border-box;animation:cgGlint 3s ease-in-out infinite}
+.profile-wrap:not(#x):not(#y):not(#z):has(.profile_mp3_player:playing) soi-profile-text::before{display:none}
+.profile-wrap:not(#x):not(#y):not(#z) soi-profile-text .profile_mp3_player:playing{--cgOff:1;transition:none;animation:cgBeat 1.6s ease-in-out infinite}
+@keyframes cgBeat{50%{box-shadow:0 0 14px 3px #d9a945}}
+@supports not selector(:playing){.profile-wrap:not(#x):not(#y):not(#z) soi-profile-text .profile_mp3_player:focus{--cgOff:1;transition:none}}
+body:has(soi-edit-profile-text) .profile-wrap .profile_mp3_player.profile_mp3_player{--cgOff:1;animation:none}
+
+.profile-wrap:not(#x):not(#y):not(#z) soi-user-image-snippet{display:block;width:92cqw;height:66cqw;margin:5cqw 4cqw 0;padding:0;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/tw-panel.svg") center top/100% auto no-repeat,linear-gradient(180deg,#3a1758f2,#1d0a2ef7);border:1.5px solid #d9a945;border-radius:5cqw;box-shadow:inset 0 0 0 4px #1d0a2e,inset 0 0 0 5px #d9a94566,inset 0 0 28px #b57bff33,0 6px 18px #0007}
+.profile-wrap:not(#x):not(#y):not(#z) soi-user-image-snippet::before{content:"✦  แกลเลอรีดาวเด่น  ✦";display:block;text-align:center;white-space:nowrap;font-family:CgHead,CgMitr,serif!important;font-weight:400;color:#ffe3a0;text-shadow:0 1px 0 #6a3d08,0 0 12px #b57bff;font-size:5.2cqw;line-height:1.8;padding-top:2cqw;height:12cqw;box-sizing:border-box}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container{position:absolute;left:0;top:12cqw;display:block;width:100%;height:52cqw;margin:0;padding:0;border:0;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/arches.svg") center top/100% 100% no-repeat;box-shadow:none;overflow:visible}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile{position:absolute;box-sizing:border-box;margin:0!important;padding:0;border:.9cqw solid #e9bd5e;border-bottom-width:1.3cqw;border-radius:50cqw 50cqw 1.5cqw 1.5cqw;box-shadow:0 0 0 1px #6a3d08,0 0 14px #b57bff88;background:#2c0f47;z-index:1;transform:none;overflow:hidden}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile :is(.img,soi-profile-image,.wrap,.image-wrapper,a){display:block;width:100%!important;height:100%!important;margin:0;padding:0;border-radius:0;overflow:hidden}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile img{display:block;width:100%!important;height:100%!important;object-fit:cover;object-position:50% 25%;border-radius:0;animation:cgZoom 9s ease-in-out infinite alternate}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile:nth-child(3n+1){left:3cqw;top:12cqw;width:26cqw;height:37cqw}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile:nth-child(3n+2){left:31cqw;top:4cqw;width:30cqw;height:45cqw}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile:nth-child(3n){left:63cqw;top:12cqw;width:26cqw;height:37cqw}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile:nth-child(n+4){z-index:2;visibility:hidden;animation:cgSwap 12s linear infinite}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile:nth-child(5){animation-delay:.35s}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile:nth-child(6){animation-delay:.7s}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile:nth-child(n+7){display:none}
+@keyframes cgSwap{0%,46%{visibility:hidden;opacity:0;transform:rotateY(80deg)}46.1%{visibility:visible;opacity:0;transform:rotateY(80deg)}52%,94%{visibility:visible;opacity:1;transform:none}100%{visibility:hidden;opacity:0;transform:rotateY(-80deg)}}
+@keyframes cgZoom{from{transform:scale(1)}to{transform:scale(1.1)}}
+.profile-wrap:not(#x):not(#y):not(#z) .imglist-container:is(:hover,:focus-within,:active) :is(.tile,img){animation-play-state:paused}
+
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container{display:block;position:relative;width:92cqw;margin:5cqw 4cqw 0;padding:2cqw 4cqw 4cqw;box-sizing:border-box;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/tw-panel.svg") center top/100% auto no-repeat,linear-gradient(180deg,#3a1758f2,#1d0a2ef7);border:1.5px solid #d9a945;border-radius:5cqw;box-shadow:inset 0 0 0 4px #1d0a2e,inset 0 0 0 5px #d9a94566,inset 0 0 28px #b57bff33,0 6px 18px #0007}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container::before{content:"✦  โหวตส่งถ้วยรางวัล  ✦";display:block;text-align:center;white-space:nowrap;font-family:CgHead,CgMitr,serif!important;font-weight:400;color:#ffe3a0;text-shadow:0 1px 0 #6a3d08,0 0 12px #b57bff;font-size:5.2cqw;line-height:1.8}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container soi-vote-info{display:block;position:static;width:100%;margin:0;padding:0;background:none;border:0;box-shadow:none}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .infos{position:static;display:flex;gap:3cqw;margin:1cqw 0 3cqw;padding:0;background:none;border:0}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .infos .info{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;margin:0;padding:1.5cqw 1cqw;background:#16061fbb;border:1px solid #d9a94599;border-radius:3cqw;box-shadow:inset 0 0 14px #b57bff44;width:auto}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .infos .info .txt{font-size:clamp(11px,3.2cqw,16px);line-height:1.5;color:#e9d3ff!important;text-align:center}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .infos .info .value{font-size:clamp(16px,6cqw,30px)!important;line-height:1.4;color:#ffe3a0!important;text-shadow:0 0 10px #e9bd5e}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-progress{display:flex;align-items:center;gap:8px;margin:0;padding:2px 4px 2px 12px;background:#f3e3ff;border:1.5px solid #e9bd5e;border-radius:999px;color:#43165f}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-progress .bar{flex:1;min-width:0}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-progress .voted{font-size:12px;color:#43165f}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-progress button{width:44px!important;height:44px!important;padding:0!important;color:#6a2fa3!important}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-progress img{content:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/trophy.webp");width:22px!important;height:31px!important;object-fit:contain}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .mdc-linear-progress__bar-inner{border-color:#9a55da!important}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .mdc-linear-progress__buffer-bar{background:#cfa9f0!important;opacity:.6}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-container{display:flex;justify-content:center;margin:3cqw 0 0}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container mat-star-rating{display:flex;justify-content:center;flex-wrap:nowrap}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container mat-star-rating button.mat-mdc-icon-button{width:clamp(48px,15cqw,72px)!important;height:clamp(62px,20cqw,96px)!important;min-width:44px!important;padding:2px!important;animation:cgHop 2.6s ease-in-out infinite}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-container button img{content:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/trophy.webp");width:100%!important;height:100%!important;object-fit:contain;filter:drop-shadow(0 2px 5px #000a)}
+.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-container button:nth-of-type(2){animation-delay:.2s}.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-container button:nth-of-type(3){animation-delay:.4s}.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-container button:nth-of-type(4){animation-delay:.6s}.profile-wrap:not(#x):not(#y):not(#z) .vote-info-container .vote-container button:nth-of-type(5){animation-delay:.8s}
+@keyframes cgHop{0%,45%,100%{transform:none}15%{transform:translateY(-7px) rotate(-5deg)}30%{transform:translateY(0) rotate(3deg)}}
+
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments{position:relative;display:block;width:92cqw;min-height:50cqw;margin:19cqw 4cqw 0;box-sizing:border-box;padding:12cqw 4cqw 24cqw;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/tw-panel.svg") center top/100% auto no-repeat,linear-gradient(180deg,#3a1758f2,#1d0a2ef7);border:1.5px solid #d9a945;border-radius:5cqw;box-shadow:inset 0 0 0 4px #1d0a2e,inset 0 0 0 5px #d9a94566,inset 0 0 28px #b57bff33,0 6px 18px #0007}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments::before{content:"สมุดอวยพรคนพิเศษ";position:absolute;left:0;right:0;top:-16cqw;height:28cqw;padding-top:17.5cqw;box-sizing:border-box;z-index:2;pointer-events:none;text-align:center;font-family:CgHead,CgMitr,serif!important;font-weight:400;color:#ffe3a0;text-shadow:0 1px 0 #6a3d08,0 0 12px #b57bff;font-size:5.2cqw;line-height:1.8;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/env.webp") center top/27cqw auto no-repeat;animation:cgBob 3.4s ease-in-out infinite alternate}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments::after{content:"";position:absolute;right:1cqw;bottom:1cqw;width:21cqw;height:23cqw;z-index:1;pointer-events:none;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/bouquet.webp") center/contain no-repeat;transform-origin:10% 96%;animation:cgMic 5s ease-in-out infinite alternate}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments soi-comments,.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comments-wrapper{display:block;position:relative;width:100%;min-width:0;margin:0;padding:0;background:none;border:0;box-shadow:none}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments :is(.write-teaser,mat-toolbar,.mat-toolbar){background:#f7efff!important;border:1.5px solid #e9bd5e;border-radius:14px;color:#2a1040;min-height:44px;margin:0 0 8px}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .write-teaser{padding:4px}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments :is(.write-teaser button,mat-toolbar button){min-width:44px;min-height:44px;color:#6a2fa3!important}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .write-teaser-input{color:#2a1040!important;background:none;border:0}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comment-section{margin:0;padding:0;list-style:none;background:none}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comment-section > li:not(.comment-spacer){list-style:none;margin:0 0 10px;background:none;border:0}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comment-section > li:not(.comment-spacer) > .comment{background:linear-gradient(160deg,#fffaff,#eeddff);border:1.5px solid #e9bd5e;border-radius:14px;box-shadow:0 3px 10px #0006;padding:8px;margin:0;animation:cgIn .7s ease-out both}
+@keyframes cgIn{from{opacity:0;transform:translateY(14px) scale(.97)}}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comment-section :is(.comment-text,.user-name,.user-name a,.footer-container,.footer-container button){color:#2a1040!important}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comment-section .comment-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comment-section .footer-container button{min-height:44px;min-width:44px}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comment-section .comment-reply{background:transparent!important}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comment-section .child-comment{background:#e2cbf7!important;border-radius:10px}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comment-section .comment-reply-placeholder:empty::before{content:"ตอบกลับ…";color:#6a4a86;font-size:13px;padding-left:12px;line-height:30px}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .center-flex button{min-height:44px;background:#f7efff!important;border:1.5px solid #e9bd5e!important;border-radius:999px;color:#2a1040!important}
+.profile-wrap:not(#x):not(#y):not(#z) .profile-comments .comment-section .comment-reply-placeholder{background:#f7efff!important;border:1px solid #c79be8!important;border-radius:999px;color:#2a1040!important}
+
+body:has(.profile-wrap) :is(.mat-mdc-dialog-surface,.mdc-dialog__surface,mat-bottom-sheet-container){outline:3px solid #d9a945!important;outline-offset:-3px;border-radius:18px!important}
+
+@keyframes cgBob{from{transform:translateY(0)}to{transform:translateY(-4px)}}
+@keyframes cgGlint{0%,55%{background-position:130% 0,0 0}100%{background-position:-40% 0,0 0}}
+mat-sidenav-container:has(.profile-wrap)::after{content:"";position:fixed;left:0;right:0;top:-600px;bottom:0;z-index:400;pointer-events:none;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/confetti.svg") 50% 0/390px 600px repeat;opacity:.75;animation:cgFall 24s linear infinite}
+@keyframes cgFall{to{transform:translate3d(0,600px,0)}}
+soi-profile:has(.profile-wrap)::after{content:"";position:fixed;z-index:450;pointer-events:none;top:0;left:max(0px,calc(50vw - 260px));width:56px;height:42px;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/fly.svg") center/contain no-repeat;filter:drop-shadow(0 4px 6px #0008);animation:cgFly 46s ease-in-out 5.4s infinite both}
+@keyframes cgFly{0%,100%{translate:0 18vh;rotate:12deg}22%{translate:6px 48vh;rotate:-8deg}40%{translate:0 80vh;rotate:12deg}47%{translate:calc(min(100vw,520px) - 62px) 74vh;rotate:-12deg}68%{translate:calc(min(100vw,520px) - 66px) 44vh;rotate:10deg}92%{translate:calc(min(100vw,520px) - 62px) 15vh;rotate:-12deg}}
+
+mat-sidenav-container:has(.profile-wrap)::before{content:"";position:fixed;inset:0;z-index:500;pointer-events:none;background:url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/gate.svg") center/contain no-repeat,url("https://manopp55-cmd.github.io/soichat-assets/gala/v1/stage.webp") center top/max(100%,520px) auto no-repeat,linear-gradient(180deg,#2c0f47,#16061f 60%);animation:cgGate 5.6s cubic-bezier(.6,0,.4,1) both}
+@keyframes cgGate{0%,84%{transform:translateY(0);visibility:visible}99%{visibility:visible}100%{transform:translateY(-102%);visibility:hidden}}
+body:has(soi-edit-profile-text) mat-sidenav-container::before,body:has(.profile-wrap):has(soi-edit-profile-text) soi-profile:has(.profile-wrap)::after{display:none}
+@media (prefers-reduced-motion:reduce){.profile-wrap:not(#x):not(#y):not(#z) *,.profile-wrap:not(#x):not(#y):not(#z) *::before,.profile-wrap:not(#x):not(#y):not(#z) *::after,body:has(.profile-wrap) .soichat-navbar-container a.link.link > :is(mat-icon:not(.visible-flex-desktop),soi-users-online-icon){animation:none!important;transition:none!important}.profile-wrap:not(#x):not(#y):not(#z) .imglist-container > .tile.tile:nth-child(n+4){display:none}mat-sidenav-container:has(.profile-wrap)::before,mat-sidenav-container:has(.profile-wrap)::after,soi-profile:has(.profile-wrap)::after{display:none}}
+[/css]
